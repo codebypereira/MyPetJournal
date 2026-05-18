@@ -45,7 +45,7 @@ if (petForm) {
 
         alert("Animal adicionado com sucesso!");
 
-        // Limpar formulário
+        
         petForm.reset();
     });
 }
@@ -118,9 +118,7 @@ function renderPets() {
     });
 }
 
-// =========================
-// RESETAR REGISTOS
-// =========================
+
 const resetBtn =
     document.getElementById("resetBtn");
 
@@ -147,6 +145,25 @@ if (resetBtn) {
     );
 }
 
+const name = document.getElementById("name");
+
+name.addEventListener("invalid", () => {
+    name.setCustomValidity("O seu pet tem um nome, né?");
+});
+
+name.addEventListener("change", () => {
+    name.setCustomValidity("");
+});
+
+const species = document.getElementById("species");
+
+species.addEventListener("invalid", () => {
+    species.setCustomValidity("Escolhe a espécie do teu pet!");
+});
+
+species.addEventListener("change", () => {
+    species.setCustomValidity("");
+});
 
 async function sharePet(
     name,

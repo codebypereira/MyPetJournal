@@ -6,7 +6,7 @@ const FILES_TO_CACHE = [
     "/register.html",
     "/offline.html",
 
-    "/css/style.css",
+    "/styles/style.css",
     "/js/app.js",
 
     "/manifest.json",
